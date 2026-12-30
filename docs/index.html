@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MA Stream — البث المباشر، أكاديمية التداول، والواحة الإسلامية</title>
+  <meta name="description" content="MA Stream — منصة مكتبية مجانية وخفيفة ومشفّرة (AES-256-GCM) لمتابعة البث التلفزيوني العالمي بدون إعلانات، وأكاديمية التداول الاحترافية، والواحة الإسلامية." />
+  <link rel="icon" href="logo.png" type="image/png" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f172a;
+      --surface-2: #162036;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
+      --accent: #10b981;
+      --gold: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #132145 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+
+    /* Navbar */
+    nav {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(14px);
+      background: rgba(7, 11, 20, 0.82);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 20px; }
+    .brand img { width: 38px; height: 38px; border-radius: 10px; box-shadow: 0 0 18px rgba(59,130,246,0.35); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 14px;
+      border: 1px solid transparent; cursor: pointer; transition: all .2s ease;
+    }
+    .btn-ghost { background: rgba(255,255,255,0.04); border-color: var(--border); color: var(--text); }
+    .btn-ghost:hover { background: rgba(255,255,255,0.1); }
+    .btn-primary { background: linear-gradient(135deg, #2563eb, #3b82f6); color: #fff; box-shadow: 0 8px 24px rgba(37,99,235,0.35); }
+    .btn-primary:hover { transform: translateY(-1px); background: linear-gradient(135deg, #1d4ed8, #2563eb); }
+    .btn-lg { padding: 14px 28px; font-size: 16px; border-radius: 12px; }
+
+    /* Hero */
+    .hero { text-align: center; padding: 72px 0 56px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      background: rgba(16, 185, 129, 0.14); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.35);
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 52px); font-weight: 900; line-height: 1.2;
+      margin-bottom: 18px;
+      background: linear-gradient(135deg, #ffffff 30%, #93c5fd 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      max-width: 720px; margin: 0 auto 30px; font-size: 17px; color: var(--muted);
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-bottom: 24px; }
+    .meta-strip {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 18px;
+      font-size: 13px; color: var(--muted);
+    }
+    .meta-strip span { display: inline-flex; align-items: center; gap: 6px; }
+
+    /* Grid */
+    .section { padding: 48px 0; }
+    .section-title { font-size: 26px; font-weight: 800; margin-bottom: 10px; text-align: center; }
+    .section-sub { color: var(--muted); text-align: center; margin-bottom: 34px; font-size: 15px; }
+    .grid {
+      display: grid; gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(22,32,54,0.85), rgba(15,23,42,0.92));
+      border: 1px solid var(--border); border-radius: 16px; padding: 24px;
+      transition: transform .2s ease, border-color .2s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: rgba(59,130,246,0.45); }
+    .card-icon {
+      width: 44px; height: 44px; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center; font-size: 22px;
+      background: rgba(59, 130, 246, 0.14); margin-bottom: 14px;
+    }
+    .card h3 { font-size: 18px; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); }
+
+    /* Security / Verify box */
+    .verify-box {
+      background: var(--surface); border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 16px; padding: 26px; margin-top: 12px;
+    }
+    .verify-box h3 { color: #6ee7b7; margin-bottom: 10px; font-size: 18px; }
+    .code-block {
+      background: #04070d; border: 1px solid var(--border); border-radius: 10px;
+      padding: 14px 16px; font-family: Consolas, monospace; font-size: 13px;
+      color: #93c5fd; overflow-x: auto; direction: ltr; text-align: left; margin-top: 10px;
+    }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .pill {
+      padding: 6px 12px; border-radius: 8px; font-size: 12px; font-weight: 600;
+      background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: #cbd5e1;
+    }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 32px 0; margin-top: 48px;
+      text-align: center; color: var(--muted); font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <div class="brand">
+        <img src="logo.png" alt="MA Stream Logo" />
+        <span>MA Stream</span>
+      </div>
+      <div class="nav-actions">
+        <button id="langToggle" class="btn btn-ghost" type="button">English</button>
+        <a class="btn btn-primary" href="https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream-v7.1.0-win-x64.zip" data-i18n="navDownload">⬇ تحميل v7.1</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge" data-i18n="badge">🛡️ إصدار محمي ومشفّر محلياً • AES-256-GCM • بدون إعلانات</div>
+      <h1 data-i18n="heroTitle">MA Stream — منصّتك المكتبية الشاملة للبث، التداول، والمحتوى الإسلامي</h1>
+      <p data-i18n="heroDesc">
+        برنامج ويندوز خفيف وسريع ومجاني بالكامل، يجمع بين القنوات التلفزيونية العالمية بدون إعلانات، وأكاديمية التداول الاحترافية (Order Flow, Volume Profile, VWAP, الأسهم والأوبشن)، والواحة الإسلامية — مع تشفير محلي كامل لبياناتك وخصوصية 100%.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream-v7.1.0-win-x64.zip" data-i18n="ctaDownload">⬇ تحميل نسخة ويندوز المحمية (v7.1.0)</a>
+        <a class="btn btn-ghost btn-lg" href="https://github.com/m4whw/ma-stream/releases" target="_blank" rel="noopener" data-i18n="ctaReleases">📦 جميع الإصدارات والتحقق (SHA-256)</a>
+      </div>
+      <div class="meta-strip">
+        <span data-i18n="metaOs">💻 Windows 10 / 11 (x64) — تشغيل مباشر بدون تثبيت .NET</span>
+        <span data-i18n="metaEnc">🔐 تشفير AES-256-GCM + نسخ احتياطي PBKDF2</span>
+        <span data-i18n="metaPriv">🚫 صفر إعلانات • صفر تتبع • صفر جمع بيانات</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" data-i18n="featTitle">لماذا MA Stream؟</h2>
+      <p class="section-sub" data-i18n="featSub">مصمم للأداء العالي، الخصوصية الصارمة، وتجربة مشاهدة وتعلّم خالية من التشتيت.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="card-icon">📺</div>
+          <h3 data-i18n="f1Title">بث تلفزيوني عالمي نظيف</h3>
+          <p data-i18n="f1Desc">قنوات مباشرة مصنفة بـ 7 لغات أساسية، مع استبعاد تلقائي للقنوات المغلقة أو المحجوبة، شاشة مقسّمة (Multi-View)، وشاشة مصغرة عائمة Always-On-Top.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📈</div>
+          <h3 data-i18n="f2Title">أكاديمية التداول الاحترافية</h3>
+          <p data-i18n="f2Desc">مسار تعليمي متدرج من 4 مستويات (AMT, Order Flow, Volume Profile, VWAP, Bookmap, ATAS) + الأسهم والأوبشن + شريط جلسات الأسواق العالمية + دفتر ملاحظات مشفّر قابل للتصدير.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🕌</div>
+          <h3 data-i18n="f3Title">الواحة الإسلامية</h3>
+          <p data-i18n="f3Desc">قنوات قرآن وبث إسلامي مباشر وموثوق، بالإضافة إلى قوائم المسلسلات التاريخية والإسلامية بالترتيب مع حفظ آخر لحظة مشاهدة ونسبة التقدم.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🛡️</div>
+          <h3 data-i18n="f4Title">حماية وتشفير بمعايير عالية</h3>
+          <p data-i18n="f4Desc">نسخة تنفيذية مجمّعة (ReadyToRun Single-File) خالية من رموز التصحيح، مع تشفير AES-256-GCM لكل التفضيلات والملاحظات، وحظر مدمج لمواقع التتبع والإعلانات.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="verify-box">
+        <h3 data-i18n="verTitle">🔐 التحقق من سلامة النسخة المحمية (SHA-256 Integrity Verification)</h3>
+        <p style="color: var(--muted); font-size: 14px;" data-i18n="verDesc">
+          كل إصدار خارجي يُنشر مرفقاً ببصمة تشفير SHA-256 للتأكد من عدم تعديل الملف بعد البناء. بعد التحميل يمكنك التحقق عبر PowerShell:
+        </p>
+        <div class="code-block">Get-FileHash .\MA-Stream-v7.1.0-win-x64.zip -Algorithm SHA256</div>
+        <div class="code-block" id="shaBox">SHA-256 (ZIP): 0efa7c48208ce1d20917b8de449c0a140de95cf210134e90d2389b51eeaa9c0f
+SHA-256 (EXE): 65d47fc9f1f6d1110241a0d30c183073f0385e307b853e6c782a8cfc97f2d67c</div>
+        <div class="pill-row">
+          <span class="pill">ReadyToRun Native Binary</span>
+          <span class="pill">Zero Telemetry</span>
+          <span class="pill">AES-256-GCM Local Vault</span>
+          <span class="pill">PBKDF2-SHA256 Backups</span>
+          <span class="pill">SSRF-Hardened Local Proxy</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>MA Stream © 2026 MA Projects — <a href="https://github.com/m4whw/ma-stream" style="text-decoration:underline;">GitHub</a> • <a href="https://github.com/m4whw/ma-stream/blob/main/PRIVACY.md" style="text-decoration:underline;">Privacy</a> • <a href="https://github.com/m4whw/ma-stream/blob/main/SECURITY.md" style="text-decoration:underline;">Security</a></p>
+    </div>
+  </footer>
+
+  <script>
+    const copy = {
+      ar: {
+        dir: 'rtl', btn: 'English',
+        navDownload: '⬇ تحميل v7.1',
+        badge: '🛡️ إصدار محمي ومشفّر محلياً • AES-256-GCM • بدون إعلانات',
+        heroTitle: 'MA Stream — منصّتك المكتبية الشاملة للبث، التداول، والمحتوى الإسلامي',
+        heroDesc: 'برنامج ويندوز خفيف وسريع ومجاني بالكامل، يجمع بين القنوات التلفزيونية العالمية بدون إعلانات، وأكاديمية التداول الاحترافية (Order Flow, Volume Profile, VWAP, الأسهم والأوبشن)، والواحة الإسلامية — مع تشفير محلي كامل لبياناتك وخصوصية 100%.',
+        ctaDownload: '⬇ تحميل نسخة ويندوز المحمية (v7.1.0)',
+        ctaReleases: '📦 جميع الإصدارات والتحقق (SHA-256)',
+        metaOs: '💻 Windows 10 / 11 (x64) — تشغيل مباشر بدون تثبيت .NET',
+        metaEnc: '🔐 تشفير AES-256-GCM + نسخ احتياطي PBKDF2',
+        metaPriv: '🚫 صفر إعلانات • صفر تتبع • صفر جمع بيانات',
+        featTitle: 'لماذا MA Stream؟',
+        featSub: 'مصمم للأداء العالي، الخصوصية الصارمة، وتجربة مشاهدة وتعلّم خالية من التشتيت.',
+        f1Title: 'بث تلفزيوني عالمي نظيف',
+        f1Desc: 'قنوات مباشرة مصنفة بـ 7 لغات أساسية، مع استبعاد تلقائي للقنوات المغلقة أو المحجوبة، شاشة مقسّمة (Multi-View)، وشاشة مصغرة عائمة Always-On-Top.',
+        f2Title: 'أكاديمية التداول الاحترافية',
+        f2Desc: 'مسار تعليمي متدرج من 4 مستويات (AMT, Order Flow, Volume Profile, VWAP, Bookmap, ATAS) + الأسهم والأوبشن + شريط جلسات الأسواق العالمية + دفتر ملاحظات مشفّر قابل للتصدير.',
+        f3Title: 'الواحة الإسلامية',
+        f3Desc: 'قنوات قرآن وبث إسلامي مباشر وموثوق، بالإضافة إلى قوائم المسلسلات التاريخية والإسلامية بالترتيب مع حفظ آخر لحظة مشاهدة ونسبة التقدم.',
+        f4Title: 'حماية وتشفير بمعايير عالية',
+        f4Desc: 'نسخة تنفيذية مجمّعة (ReadyToRun Single-File) خالية من رموز التصحيح، مع تشفير AES-256-GCM لكل التفضيلات والملاحظات، وحظر مدمج لمواقع التتبع والإعلانات.',
+        verTitle: '🔐 التحقق من سلامة النسخة المحمية (SHA-256 Integrity Verification)',
+        verDesc: 'كل إصدار خارجي يُنشر مرفقاً ببصمة تشفير SHA-256 للتأكد من عدم تعديل الملف بعد البناء. بعد التحميل يمكنك التحقق عبر PowerShell:'
+      },
+      en: {
+        dir: 'ltr', btn: 'العربية',
+        navDownload: '⬇ Download v7.1',
+        badge: '🛡️ Protected & Locally Encrypted • AES-256-GCM • Ad-Free',
+        heroTitle: 'MA Stream — All-in-One Encrypted Live TV, Trading Academy & Islamic Hub',
+        heroDesc: 'A lightweight, ad-free Windows desktop platform combining global live IPTV, a structured Pro Trading Academy (Order Flow, Volume Profile, VWAP, Stocks & Options), and an Islamic Media Hub — with local AES-256-GCM encryption and zero telemetry.',
+        ctaDownload: '⬇ Download Protected Windows Build (v7.1.0)',
+        ctaReleases: '📦 All Releases & SHA-256 Checksums',
+        metaOs: '💻 Windows 10 / 11 (x64) — Self-Contained, No .NET Required',
+        metaEnc: '🔐 AES-256-GCM Local Vault + PBKDF2 Encrypted Backups',
+        metaPriv: '🚫 Zero Ads • Zero Trackers • Zero Data Collection',
+        featTitle: 'Why MA Stream?',
+        featSub: 'Engineered for low RAM footprint, strict privacy, and distraction-free watching and learning.',
+        f1Title: 'Clean Global Live TV',
+        f1Desc: 'Curated live channels across 7 core languages with automatic dead/geo-blocked pruning, Split-Screen Multi-View, and a true Always-On-Top Mini Window.',
+        f2Title: 'Pro Trading Academy',
+        f2Desc: '4-level structured curriculum (AMT, Order Flow, Volume Profile, VWAP, Bookmap, ATAS), Stocks & Options, Live Global Market Sessions bar, and an encrypted Trading Playbook with Markdown export.',
+        f3Title: 'Islamic Media Hub',
+        f3Desc: 'Verified live Quran & Islamic TV channels alongside ordered historical and Islamic series with resume timestamps and per-episode progress tracking.',
+        f4Title: 'Protected & Hardened',
+        f4Desc: 'Compiled ReadyToRun single-file binary with stripped debug symbols, AES-256-GCM encrypted local storage, SSRF-hardened loopback proxy, and built-in ad/tracker blocking.',
+        verTitle: '🔐 Verify Protected Release Integrity (SHA-256)',
+        verDesc: 'Every public release ships with cryptographic SHA-256 checksums so you can verify authenticity before running:'
+      }
+    };
+    let cur = 'ar';
+    document.getElementById('langToggle').addEventListener('click', () => {
+      cur = cur === 'ar' ? 'en' : 'ar';
+      const d = copy[cur];
+      document.documentElement.lang = cur;
+      document.documentElement.dir = d.dir;
+      document.getElementById('langToggle').textContent = d.btn;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const k = el.getAttribute('data-i18n');
+        if (d[k]) el.textContent = d[k];
+      });
+    });
+  </script>
+</body>
+</html>

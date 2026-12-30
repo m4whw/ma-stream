@@ -1,0 +1,29 @@
+# MA Stream
+
+**MA Stream** is a lightweight, ad-free, locally encrypted Windows desktop platform combining:
+- **Global Live TV** (7 core languages, dead/geo-blocked channel pruning, Multi-View Split Screen, Always-On-Top Mini Window)
+- **Pro Trading Academy** (4 structured levels covering AMT, Order Flow, Volume Profile, VWAP, Bookmap, ATAS, Stocks & Options, Live Market Sessions clock, and an encrypted Trading Playbook with Markdown export)
+- **Islamic Media Hub** (verified Live Quran & Islamic TV channels + ordered historical & Islamic series with resume timestamps)
+
+🌐 **Website:** https://m4whw.github.io/ma-stream/  
+📦 **Latest Protected Release:** https://github.com/m4whw/ma-stream/releases/latest
+
+---
+
+## Security & Protection Highlights
+- **Closed-Source Protected Distribution:** Source code remains in a private repository; public releases ship as **ReadyToRun Native Single-File** Windows x64 binaries with debug symbols stripped (`DebugType=none`).
+- **SHA-256 Integrity Verification:** Every release includes `SHA256SUMS.txt` so you can verify archive and executable integrity before running.
+- **AES-256-GCM Local Vault:** All favorites, watch history, resume timestamps, custom playlists, and trading notes are encrypted locally on disk.
+- **PBKDF2-SHA256 Portable Backups:** Export/import password-protected `.mastream` backups.
+- **Zero Telemetry:** No analytics, no ads, no background tracking, no third-party data collection.
+
+## Installation (Windows 10 / 11 x64)
+1. Download `MA-Stream-v7.1.0-win-x64.zip` from [Releases](https://github.com/m4whw/ma-stream/releases/latest).
+2. *(Optional)* Verify SHA-256 checksum in PowerShell:
+   ```powershell
+   Get-FileHash .\MA-Stream-v7.1.0-win-x64.zip -Algorithm SHA256
+   ```
+3. Extract the ZIP folder and run `MA-Stream.exe`. No `.NET` runtime installation is required.
+
+---
+See [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md) for full details.
