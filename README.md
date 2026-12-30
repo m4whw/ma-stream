@@ -18,12 +18,13 @@
 - **Zero Telemetry:** No analytics, no ads, no background tracking, no third-party data collection.
 
 ## Installation (Windows 10 / 11 x64)
-1. Download `MA-Stream-v7.2.0-win-x64.zip` from [Releases](https://github.com/m4whw/ma-stream/releases/latest).
+1. Download standalone `MA-Stream.exe` directly from [Releases](https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream.exe).
 2. *(Optional)* Verify SHA-256 checksum in PowerShell:
    ```powershell
-   Get-FileHash .\MA-Stream-v7.2.0-win-x64.zip -Algorithm SHA256
+   Get-FileHash .\MA-Stream.exe -Algorithm SHA256
    ```
-3. Extract the ZIP folder and run `MA-Stream.exe`. No `.NET` runtime installation is required.
+3. Run `MA-Stream.exe` directly — single standalone executable with embedded UI & logo icon, no extraction and no `.NET` runtime installation required.
 
 ---
-See [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md) for full details.
+## Legal Disclaimer
+MA Stream is strictly a local media player and personal learning organizer. It does **not** host, store, own, or broadcast any streams or third-party content. Educational content is for skill development only and is not financial advice. Provided "AS IS" with zero legal or financial liability on the developer. See [DISCLAIMER.md](DISCLAIMER.md), [PRIVACY.md](PRIVACY.md), and [SECURITY.md](SECURITY.md).

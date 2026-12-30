@@ -133,7 +133,7 @@
       </div>
       <div class="nav-actions">
         <button id="langToggle" class="btn btn-ghost" type="button">English</button>
-        <a class="btn btn-primary" href="https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream-v7.2.0-win-x64.zip" data-i18n="navDownload">⬇ تحميل v7.2</a>
+        <a class="btn btn-primary" href="https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream.exe" data-i18n="navDownload">⬇ تحميل v7.3 (.exe)</a>
       </div>
     </div>
   </nav>
@@ -146,7 +146,7 @@
         برنامج ويندوز خفيف وسريع ومجاني بالكامل، يجمع بين القنوات التلفزيونية العالمية بدون إعلانات، وأكاديمية تعليم مرنة بأقسام وتصنيفات قابلة للتخصيص لأي مجال (التداول، البرمجة، اللغات، وغيرها)، والواحة الإسلامية — مع تشفير محلي كامل لبياناتك وخصوصية 100%.
       </p>
       <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream-v7.2.0-win-x64.zip" data-i18n="ctaDownload">⬇ تحميل نسخة ويندوز المحمية (v7.2.0)</a>
+        <a class="btn btn-primary btn-lg" href="https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream.exe" data-i18n="ctaDownload">⬇ تحميل MA-Stream.exe المحمي (v7.3.0)</a>
         <a class="btn btn-ghost btn-lg" href="https://github.com/m4whw/ma-stream/releases" target="_blank" rel="noopener" data-i18n="ctaReleases">📦 جميع الإصدارات والتحقق (SHA-256)</a>
       </div>
       <div class="meta-strip">
@@ -189,9 +189,8 @@
         <p style="color: var(--muted); font-size: 14px;" data-i18n="verDesc">
           كل إصدار خارجي يُنشر مرفقاً ببصمة تشفير SHA-256 للتأكد من عدم تعديل الملف بعد البناء. بعد التحميل يمكنك التحقق عبر PowerShell:
         </p>
-        <div class="code-block">Get-FileHash .\MA-Stream-v7.2.0-win-x64.zip -Algorithm SHA256</div>
-        <div class="code-block" id="shaBox">SHA-256 (ZIP): 0f51dc43f454b44e0af7bee328c88c77567b113a4fb9288f00e4756e35b789be
-SHA-256 (EXE): 33bea6404f1be6ee85df1a6df4b026881d193ee67c68471fc006cabbc3892c21</div>
+        <div class="code-block">Get-FileHash .\MA-Stream.exe -Algorithm SHA256</div>
+        <div class="code-block" id="shaBox">SHA-256 (MA-Stream.exe v7.3.0): 18012f3f6e4a787b348eb0dee02a613c2375b1f32c95b9da7d9d9613adee5ec9</div>
         <div class="pill-row">
           <span class="pill">ReadyToRun Native Binary</span>
           <span class="pill">Zero Telemetry</span>
@@ -200,12 +199,18 @@ SHA-256 (EXE): 33bea6404f1be6ee85df1a6df4b026881d193ee67c68471fc006cabbc3892c21<
           <span class="pill">SSRF-Hardened Local Proxy</span>
         </div>
       </div>
+      <div class="verify-box" style="margin-top:24px;border-color:rgba(245,158,11,0.35);">
+        <h3 style="color:#fbbf24;" data-i18n="discTitle">⚖️ إخلاء المسؤولية القانونية (Legal Disclaimer)</h3>
+        <p style="color: var(--muted); font-size: 13.5px;" data-i18n="discBody">
+          برنامج MA Stream هو مشغّل وسائط ومنظّم تعليمي محلي فقط؛ لا يستضيف أو يخزّن أو يبث أو يملك أي قنوات تلفزيونية أو روابط أو قوائم طرف ثالث. القنوات العامة مصدرها أدلة مفتوحة (iptv-org) أو روابط يضيفها المستخدم بنفسه، وجميع المواد التعليمية (بما فيها التداول) لأغراض التعلّم وتطوير المهارات فقط وليست نصيحة مالية أو استثمارية. يتحمّل المستخدم كامل المسؤولية القانونية عن التزامه بقوانين بلده، ويُقدّم البرنامج «كما هو» (AS IS) دون أي مسؤولية قانونية أو مالية على المطوّر.
+        </p>
+      </div>
     </section>
   </main>
 
   <footer>
     <div class="container">
-      <p>MA Stream © 2026 MA Projects — <a href="https://github.com/m4whw/ma-stream" style="text-decoration:underline;">GitHub</a> • <a href="https://github.com/m4whw/ma-stream/blob/main/PRIVACY.md" style="text-decoration:underline;">Privacy</a> • <a href="https://github.com/m4whw/ma-stream/blob/main/SECURITY.md" style="text-decoration:underline;">Security</a></p>
+      <p>MA Stream © 2026 MA Projects — <a href="https://github.com/m4whw/ma-stream" style="text-decoration:underline;">GitHub</a> • <a href="https://github.com/m4whw/ma-stream/blob/main/PRIVACY.md" style="text-decoration:underline;">Privacy</a> • <a href="https://github.com/m4whw/ma-stream/blob/main/SECURITY.md" style="text-decoration:underline;">Security</a> • <a href="https://github.com/m4whw/ma-stream/blob/main/DISCLAIMER.md" style="text-decoration:underline;">Disclaimer</a></p>
     </div>
   </footer>
 
@@ -213,11 +218,11 @@ SHA-256 (EXE): 33bea6404f1be6ee85df1a6df4b026881d193ee67c68471fc006cabbc3892c21<
     const copy = {
       ar: {
         dir: 'rtl', btn: 'English',
-        navDownload: '⬇ تحميل v7.2',
+        navDownload: '⬇ تحميل v7.3 (.exe)',
         badge: '🛡️ إصدار محمي ومشفّر محلياً • AES-256-GCM • بدون إعلانات',
         heroTitle: 'MA Stream — منصّتك المكتبية الشاملة للبث، التعليم، والمحتوى الإسلامي',
         heroDesc: 'برنامج ويندوز خفيف وسريع ومجاني بالكامل، يجمع بين القنوات التلفزيونية العالمية بدون إعلانات، وأكاديمية تعليم مرنة بأقسام وتصنيفات قابلة للتخصيص لأي مجال (التداول، البرمجة، اللغات، وغيرها)، والواحة الإسلامية — مع تشفير محلي كامل لبياناتك وخصوصية 100%.',
-        ctaDownload: '⬇ تحميل نسخة ويندوز المحمية (v7.2.0)',
+        ctaDownload: '⬇ تحميل MA-Stream.exe المحمي (v7.3.0)',
         ctaReleases: '📦 جميع الإصدارات والتحقق (SHA-256)',
         metaOs: '💻 Windows 10 / 11 (x64) — تشغيل مباشر بدون تثبيت .NET',
         metaEnc: '🔐 تشفير AES-256-GCM + نسخ احتياطي PBKDF2',
@@ -233,15 +238,17 @@ SHA-256 (EXE): 33bea6404f1be6ee85df1a6df4b026881d193ee67c68471fc006cabbc3892c21<
         f4Title: 'حماية وتشفير بمعايير عالية',
         f4Desc: 'نسخة تنفيذية مجمّعة (ReadyToRun Single-File) خالية من رموز التصحيح، مع تشفير AES-256-GCM لكل التفضيلات والملاحظات، وحظر مدمج لمواقع التتبع والإعلانات.',
         verTitle: '🔐 التحقق من سلامة النسخة المحمية (SHA-256 Integrity Verification)',
-        verDesc: 'كل إصدار خارجي يُنشر مرفقاً ببصمة تشفير SHA-256 للتأكد من عدم تعديل الملف بعد البناء. بعد التحميل يمكنك التحقق عبر PowerShell:'
+        verDesc: 'كل إصدار خارجي يُنشر مرفقاً ببصمة تشفير SHA-256 للتأكد من عدم تعديل الملف بعد البناء. بعد التحميل يمكنك التحقق عبر PowerShell:',
+        discTitle: '⚖️ إخلاء المسؤولية القانونية (Legal Disclaimer)',
+        discBody: 'برنامج MA Stream هو مشغّل وسائط ومنظّم تعليمي محلي فقط؛ لا يستضيف أو يخزّن أو يبث أو يملك أي قنوات تلفزيونية أو روابط أو قوائم طرف ثالث. القنوات العامة مصدرها أدلة مفتوحة (iptv-org) أو روابط يضيفها المستخدم بنفسه، وجميع المواد التعليمية (بما فيها التداول) لأغراض التعلّم وتطوير المهارات فقط وليست نصيحة مالية أو استثمارية. يتحمّل المستخدم كامل المسؤولية القانونية عن التزامه بقوانين بلده، ويُقدّم البرنامج «كما هو» (AS IS) دون أي مسؤولية قانونية أو مالية على المطوّر.'
       },
       en: {
         dir: 'ltr', btn: 'العربية',
-        navDownload: '⬇ Download v7.2',
+        navDownload: '⬇ Download v7.3 (.exe)',
         badge: '🛡️ Protected & Locally Encrypted • AES-256-GCM • Ad-Free',
         heroTitle: 'MA Stream — All-in-One Encrypted Live TV, Learning Academy & Islamic Hub',
         heroDesc: 'A lightweight, ad-free Windows desktop platform combining global live IPTV, a fully customizable Learning Academy for any discipline (Trading, Coding, Languages, Design), and an Islamic Media Hub — with local AES-256-GCM encryption and zero telemetry.',
-        ctaDownload: '⬇ Download Protected Windows Build (v7.2.0)',
+        ctaDownload: '⬇ Download Standalone MA-Stream.exe (v7.3.0)',
         ctaReleases: '📦 All Releases & SHA-256 Checksums',
         metaOs: '💻 Windows 10 / 11 (x64) — Self-Contained, No .NET Required',
         metaEnc: '🔐 AES-256-GCM Local Vault + PBKDF2 Encrypted Backups',
@@ -257,7 +264,9 @@ SHA-256 (EXE): 33bea6404f1be6ee85df1a6df4b026881d193ee67c68471fc006cabbc3892c21<
         f4Title: 'Protected & Hardened',
         f4Desc: 'Compiled ReadyToRun single-file binary with stripped debug symbols, AES-256-GCM encrypted local storage, SSRF-hardened loopback proxy, and built-in ad/tracker blocking.',
         verTitle: '🔐 Verify Protected Release Integrity (SHA-256)',
-        verDesc: 'Every public release ships with cryptographic SHA-256 checksums so you can verify authenticity before running:'
+        verDesc: 'Every public release ships with cryptographic SHA-256 checksums so you can verify authenticity before running:',
+        discTitle: '⚖️ Legal Disclaimer',
+        discBody: 'MA Stream is strictly a local desktop media player and learning organizer. It does not host, store, own, or broadcast any TV channels, streams, or third-party playlists. Public streams originate from open directories (iptv-org) or user-added URLs, and all educational materials (including trading) are strictly for education and skill development — not financial or investment advice. Users bear full legal responsibility for complying with local laws. Provided "AS IS" with zero legal or financial liability on the developer.'
       }
     };
     let cur = 'ar';
