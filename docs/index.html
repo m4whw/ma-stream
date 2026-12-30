@@ -133,7 +133,7 @@
       </div>
       <div class="nav-actions">
         <button id="langToggle" class="btn btn-ghost" type="button">English</button>
-        <a class="btn btn-primary" href="https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream.exe" data-i18n="navDownload">⬇ تحميل v7.3 (.exe)</a>
+        <a class="btn btn-primary" href="https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream-Setup.exe" data-i18n="navDownload">⬇ تحميل v7.3 (تثبيت)</a>
       </div>
     </div>
   </nav>
@@ -146,8 +146,9 @@
         برنامج ويندوز خفيف وسريع ومجاني بالكامل، يجمع بين القنوات التلفزيونية العالمية بدون إعلانات، وأكاديمية تعليم مرنة بأقسام وتصنيفات قابلة للتخصيص لأي مجال (التداول، البرمجة، اللغات، وغيرها)، والواحة الإسلامية — مع تشفير محلي كامل لبياناتك وخصوصية 100%.
       </p>
       <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream.exe" data-i18n="ctaDownload">⬇ تحميل MA-Stream.exe المحمي (v7.3.0)</a>
-        <a class="btn btn-ghost btn-lg" href="https://github.com/m4whw/ma-stream/releases" target="_blank" rel="noopener" data-i18n="ctaReleases">📦 جميع الإصدارات والتحقق (SHA-256)</a>
+        <a class="btn btn-primary btn-lg" href="https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream-Setup.exe" data-i18n="ctaDownload">⬇ تحميل ملف التثبيت الرسمي MA-Stream-Setup.exe (v7.3.0)</a>
+        <a class="btn btn-ghost btn-lg" href="https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream.exe" data-i18n="ctaPortable">⚡ النسخة المحمولة (Portable EXE)</a>
+        <a class="btn btn-ghost btn-lg" href="https://github.com/m4whw/ma-stream/releases" target="_blank" rel="noopener" data-i18n="ctaReleases">📦 الإصدارات و SHA-256</a>
       </div>
       <div class="meta-strip">
         <span data-i18n="metaOs">💻 Windows 10 / 11 (x64) — تشغيل مباشر بدون تثبيت .NET</span>
@@ -189,8 +190,9 @@
         <p style="color: var(--muted); font-size: 14px;" data-i18n="verDesc">
           كل إصدار خارجي يُنشر مرفقاً ببصمة تشفير SHA-256 للتأكد من عدم تعديل الملف بعد البناء. بعد التحميل يمكنك التحقق عبر PowerShell:
         </p>
-        <div class="code-block">Get-FileHash .\MA-Stream.exe -Algorithm SHA256</div>
-        <div class="code-block" id="shaBox">SHA-256 (MA-Stream.exe v7.3.0): 18012f3f6e4a787b348eb0dee02a613c2375b1f32c95b9da7d9d9613adee5ec9</div>
+        <div class="code-block">Get-FileHash .\MA-Stream-Setup.exe -Algorithm SHA256</div>
+        <div class="code-block" id="shaBox">SHA-256 (MA-Stream-Setup.exe v7.3.0): 3ca635c81ca871e0592fa8b517b96af5288ae8951fddf3e70655de405ede8fbf
+SHA-256 (MA-Stream.exe Portable):     18012f3f6e4a787b348eb0dee02a613c2375b1f32c95b9da7d9d9613adee5ec9</div>
         <div class="pill-row">
           <span class="pill">ReadyToRun Native Binary</span>
           <span class="pill">Zero Telemetry</span>
@@ -218,11 +220,12 @@
     const copy = {
       ar: {
         dir: 'rtl', btn: 'English',
-        navDownload: '⬇ تحميل v7.3 (.exe)',
+        navDownload: '⬇ تحميل v7.3 (تثبيت)',
         badge: '🛡️ إصدار محمي ومشفّر محلياً • AES-256-GCM • بدون إعلانات',
         heroTitle: 'MA Stream — منصّتك المكتبية الشاملة للبث، التعليم، والمحتوى الإسلامي',
         heroDesc: 'برنامج ويندوز خفيف وسريع ومجاني بالكامل، يجمع بين القنوات التلفزيونية العالمية بدون إعلانات، وأكاديمية تعليم مرنة بأقسام وتصنيفات قابلة للتخصيص لأي مجال (التداول، البرمجة، اللغات، وغيرها)، والواحة الإسلامية — مع تشفير محلي كامل لبياناتك وخصوصية 100%.',
-        ctaDownload: '⬇ تحميل MA-Stream.exe المحمي (v7.3.0)',
+        ctaDownload: '⬇ تحميل ملف التثبيت الرسمي MA-Stream-Setup.exe (v7.3.0)',
+        ctaPortable: '⚡ النسخة المحمولة (Portable EXE)',
         ctaReleases: '📦 جميع الإصدارات والتحقق (SHA-256)',
         metaOs: '💻 Windows 10 / 11 (x64) — تشغيل مباشر بدون تثبيت .NET',
         metaEnc: '🔐 تشفير AES-256-GCM + نسخ احتياطي PBKDF2',
@@ -244,11 +247,12 @@
       },
       en: {
         dir: 'ltr', btn: 'العربية',
-        navDownload: '⬇ Download v7.3 (.exe)',
+        navDownload: '⬇ Download v7.3 (Setup)',
         badge: '🛡️ Protected & Locally Encrypted • AES-256-GCM • Ad-Free',
         heroTitle: 'MA Stream — All-in-One Encrypted Live TV, Learning Academy & Islamic Hub',
         heroDesc: 'A lightweight, ad-free Windows desktop platform combining global live IPTV, a fully customizable Learning Academy for any discipline (Trading, Coding, Languages, Design), and an Islamic Media Hub — with local AES-256-GCM encryption and zero telemetry.',
-        ctaDownload: '⬇ Download Standalone MA-Stream.exe (v7.3.0)',
+        ctaDownload: '⬇ Download Official Installer MA-Stream-Setup.exe (v7.3.0)',
+        ctaPortable: '⚡ Portable Standalone EXE',
         ctaReleases: '📦 All Releases & SHA-256 Checksums',
         metaOs: '💻 Windows 10 / 11 (x64) — Self-Contained, No .NET Required',
         metaEnc: '🔐 AES-256-GCM Local Vault + PBKDF2 Encrypted Backups',

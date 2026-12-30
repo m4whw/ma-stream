@@ -18,12 +18,15 @@
 - **Zero Telemetry:** No analytics, no ads, no background tracking, no third-party data collection.
 
 ## Installation (Windows 10 / 11 x64)
-1. Download standalone `MA-Stream.exe` directly from [Releases](https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream.exe).
-2. *(Optional)* Verify SHA-256 checksum in PowerShell:
-   ```powershell
-   Get-FileHash .\MA-Stream.exe -Algorithm SHA256
-   ```
-3. Run `MA-Stream.exe` directly — single standalone executable with embedded UI & logo icon, no extraction and no `.NET` runtime installation required.
+- **Recommended — Official Windows Installer (`MA-Stream-Setup.exe`):**  
+  Download [MA-Stream-Setup.exe](https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream-Setup.exe) (bilingual Arabic/English setup wizard, creates Desktop & Start Menu shortcuts, clean Add/Remove Programs uninstaller).
+- **Alternative — Portable Standalone (`MA-Stream.exe`):**  
+  Download [MA-Stream.exe](https://github.com/m4whw/ma-stream/releases/latest/download/MA-Stream.exe) to run directly without installation.
+- *(Optional)* Verify SHA-256 checksum in PowerShell:
+  ```powershell
+  Get-FileHash .\MA-Stream-Setup.exe -Algorithm SHA256
+  ```
+  No `.NET` runtime installation is required.
 
 ---
 ## Legal Disclaimer
